@@ -29,3 +29,9 @@ Todos os CTAs comerciais levam ao formulário. Após validação, o site monta a
 - Elementos flutuantes discretos nas seções de serviços e depoimentos.
 - Movimento respeita `prefers-reduced-motion`.
 - Ícone oficial do Instagram reforçado no header, mantendo link para @party.ttruck.
+
+
+## V4
+- Logomarca do rodapé ajustada para branco, garantindo contraste no fundo escuro.
+- Texto institucional do rodapé com contraste reforçado.
+- Adicionada a opção “15 anos” ao campo Tipo de evento do formulário.
