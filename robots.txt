@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Adicione a URL do sitemap após definir o domínio final.

@@ -1,0 +1,9 @@
+{
+  "name":"Party Truck",
+  "short_name":"Party Truck",
+  "start_url":"/",
+  "display":"standalone",
+  "background_color":"#fffaf3",
+  "theme_color":"#552618",
+  "icons":[{"src":"assets/images/favicon.png","sizes":"512x512","type":"image/png"}]
+}
