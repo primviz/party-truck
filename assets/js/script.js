@@ -35,6 +35,7 @@ form.addEventListener('submit',e=>{
     `*Nome:* ${data.get('name')}`,
     `*Telefone:* ${data.get('phone')}`,
     `*Tipo de evento:* ${data.get('event')}`,
+    `*Serviço desejado:* ${data.get('service')}`,
     `*Data do evento:* ${date}`,
     `*Local:* ${data.get('place')}`,
     `*Quantidade de convidados:* ${data.get('guests')}`
