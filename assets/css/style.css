@@ -48,3 +48,5 @@
   .brand-marquee{padding:10px 0}.marquee-set{gap:16px;padding-right:16px}.marquee-set span{font-size:.68rem}
   .floater.f1{font-size:5rem;right:-18px}.floater.f2{left:-8px}
 }
+
+.primviz-credit{width:100%;font-size:.75rem;color:#9a9a9a;text-align:center;margin:.5rem 0 0}.primviz-credit a{color:inherit;text-decoration:none;transition:color .2s ease}.primviz-credit a:hover{color:var(--pink,currentColor)}.primviz-arrow{display:inline-block;transition:transform .2s ease}.primviz-credit a:hover .primviz-arrow{transform:translateX(3px)}

@@ -36,11 +36,12 @@ form.addEventListener('submit',e=>{
     `*Telefone:* ${data.get('phone')}`,
     `*Tipo de evento:* ${data.get('event')}`,
     `*Serviço desejado:* ${data.get('service')}`,
+    `*Como nos conheceu:* ${data.get('discovery')}`,
     `*Data do evento:* ${date}`,
     `*Local:* ${data.get('place')}`,
     `*Quantidade de convidados:* ${data.get('guests')}`
   ].join('\n');
-  if(typeof gtag==='function') gtag('event','generate_lead',{event_category:'formulario',event_label:'whatsapp'});
+  if(typeof window.gtag==='function') window.gtag('event','lead_whatsapp',{event_category:'whatsapp_form'});
   window.open(`https://wa.me/5598989184034?text=${encodeURIComponent(msg)}`,'_blank','noopener');
 });
 
